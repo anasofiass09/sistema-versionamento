@@ -1,1 +1,1 @@
-# sistema-versionamento - alteração feita pelo colega A
+# Projeto ASP.NET - Alteracao conciliada (Equipe + Local)
